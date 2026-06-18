@@ -1,0 +1,15 @@
+{
+  "name": "malicious-demo",
+  "version": "1.0.0",
+  "description": "Test fixture for malicious-packages CLI scan (BCE-59490). Mixes packages WITH and WITHOUT advisoryLink so the CLI Malicious Packages Summary table exercises both code paths.",
+  "dependencies": {
+    "lodash": "4.17.21",
+    "express": "4.18.2",
+    "path-addon": "1.0.4",
+    "asavie-ui": "99.0.2",
+    "path-internal": "1.0.10",
+    "harmony-enablers-test-2026": "1.0.0",
+    "echarts-for-react": "3.0.7",
+    "@portal-reporting/report-ui-templates": "100.99.99"
+  }
+}
